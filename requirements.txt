@@ -1,0 +1,7 @@
+# Voice Translation WebSocket API Requirements
+fastapi>=0.104.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+python-dotenv>=1.0.0
+openai>=1.0.0
+websockets>=12.0
